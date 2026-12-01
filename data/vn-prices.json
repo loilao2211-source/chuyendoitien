@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:00:26.000Z",
+  "updatedAt": "2026-12-01T01:50:04.000Z",
   "source": "Tự động cập nhật từ WebGia/SJC-compatible public pages",
   "description": "Fallback snapshot cho giá vàng và xăng dầu Việt Nam. Runtime APIs thử nguồn live trước, rồi mới dùng file này.",
   "gold": {
@@ -8,8 +8,8 @@
       {
         "brand": "SJC",
         "type": "Vàng SJC 1L, 5c, 10c",
-        "buy": 131200000,
-        "sell": 135700000,
+        "buy": 130400000,
+        "sell": 134900000,
         "logo": "/logos/gold/SJC.png"
       },
       {
@@ -36,8 +36,8 @@
       {
         "brand": "Phú Quý",
         "type": "Vàng 999.9",
-        "buy": 130000000,
-        "sell": 135700000,
+        "buy": 129200000,
+        "sell": 134900000,
         "logo": "/logos/gold/PhuQuy.png"
       }
     ],
@@ -130,7 +130,7 @@
         "vn_sjc": {
           "label": "SJC (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 135700000,
+          "priceVnd": 134900000,
           "icon": "🥇"
         },
         "vn_pnj": {
@@ -154,7 +154,7 @@
         "vn_baotin": {
           "label": "Phú Quý (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 135700000,
+          "priceVnd": 134900000,
           "icon": "✨"
         }
       }
