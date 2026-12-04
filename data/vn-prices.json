@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:00:24.000Z",
+  "updatedAt": "2026-12-04T07:50:05.000Z",
   "source": "Tự động cập nhật từ WebGia/SJC-compatible public pages",
   "description": "Fallback snapshot cho giá vàng và xăng dầu Việt Nam. Runtime APIs thử nguồn live trước, rồi mới dùng file này.",
   "gold": {
@@ -8,36 +8,36 @@
       {
         "brand": "SJC",
         "type": "Vàng SJC 1L, 5c, 10c",
-        "buy": 132000000,
-        "sell": 136000000,
+        "buy": 131500000,
+        "sell": 135500000,
         "logo": "/logos/gold/SJC.png"
       },
       {
         "brand": "PNJ",
         "type": "Vàng 9999 (24K)",
-        "buy": 127000000,
-        "sell": 132000000,
+        "buy": 125500000,
+        "sell": 131500000,
         "logo": "/logos/gold/PNJ.webp"
       },
       {
         "brand": "Bảo Tín Minh Châu",
         "type": "Vàng 9999",
-        "buy": 129500000,
-        "sell": 134500000,
+        "buy": 130700000,
+        "sell": 135700000,
         "logo": "/logos/gold/BTMC.png"
       },
       {
         "brand": "Doji",
         "type": "Vàng SJC",
-        "buy": 132000000,
-        "sell": 136000000,
+        "buy": 131500000,
+        "sell": 135500000,
         "logo": "/logos/gold/DOJI.jpg"
       },
       {
         "brand": "Phú Quý",
         "type": "Vàng 999.9",
         "buy": 130000000,
-        "sell": 136000000,
+        "sell": 135500000,
         "logo": "/logos/gold/PhuQuy.png"
       }
     ],
@@ -53,20 +53,20 @@
       {
         "code": "E5 RON92",
         "name": "Xăng E5 RON 92",
-        "region1": 18390,
-        "region2": 18750
+        "region1": 17840,
+        "region2": 18190
       },
       {
         "code": "DO 0.05S",
         "name": "Dầu diesel 0.05S-II",
-        "region1": 24960,
-        "region2": 25450
+        "region1": 24780,
+        "region2": 25270
       },
       {
         "code": "Kerosene",
         "name": "Dầu hỏa",
-        "region1": 24290,
-        "region2": 24770
+        "region1": 24300,
+        "region2": 24780
       },
       {
         "code": "Mazut",
@@ -130,31 +130,31 @@
         "vn_sjc": {
           "label": "SJC (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 136000000,
+          "priceVnd": 135500000,
           "icon": "🥇"
         },
         "vn_pnj": {
           "label": "PNJ (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 132000000,
+          "priceVnd": 131500000,
           "icon": "💎"
         },
         "vn_btmc": {
           "label": "BTMC (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 134500000,
+          "priceVnd": 135700000,
           "icon": "⭐"
         },
         "vn_doji": {
           "label": "DOJI (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 136000000,
+          "priceVnd": 135500000,
           "icon": "🌟"
         },
         "vn_baotin": {
           "label": "Phú Quý (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 136000000,
+          "priceVnd": 135500000,
           "icon": "✨"
         }
       }
@@ -195,7 +195,7 @@
           "label": "Xăng E5 RON92 (VND/L)",
           "unit": "L",
           "fromBarrel": 158.987,
-          "priceVnd": 18390
+          "priceVnd": 17840
         },
         "vn_ron95": {
           "label": "Xăng RON95-III (VND/L)",
@@ -207,7 +207,7 @@
           "label": "Dầu DO 0.05S (VND/L)",
           "unit": "L",
           "fromBarrel": 158.987,
-          "priceVnd": 24960
+          "priceVnd": 24780
         }
       }
     }
