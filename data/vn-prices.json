@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:50:04.000Z",
+  "updatedAt": "2026-12-08T18:00:13.000Z",
   "source": "Tự động cập nhật từ WebGia/SJC-compatible public pages",
   "description": "Fallback snapshot cho giá vàng và xăng dầu Việt Nam. Runtime APIs thử nguồn live trước, rồi mới dùng file này.",
   "gold": {
@@ -8,8 +8,8 @@
       {
         "brand": "SJC",
         "type": "Vàng SJC 1L, 5c, 10c",
-        "buy": 133000000,
-        "sell": 137000000,
+        "buy": 132500000,
+        "sell": 136500000,
         "logo": "/logos/gold/SJC.png"
       },
       {
@@ -22,22 +22,22 @@
       {
         "brand": "Bảo Tín Minh Châu",
         "type": "Vàng 9999",
-        "buy": 133000000,
-        "sell": 137500000,
+        "buy": 132500000,
+        "sell": 136500000,
         "logo": "/logos/gold/BTMC.png"
       },
       {
         "brand": "Doji",
         "type": "Vàng SJC",
-        "buy": 133000000,
-        "sell": 137000000,
+        "buy": 132500000,
+        "sell": 136500000,
         "logo": "/logos/gold/DOJI.jpg"
       },
       {
         "brand": "Phú Quý",
         "type": "Vàng 999.9",
-        "buy": 132000000,
-        "sell": 137000000,
+        "buy": 132500000,
+        "sell": 136500000,
         "logo": "/logos/gold/PhuQuy.png"
       }
     ],
@@ -130,7 +130,7 @@
         "vn_sjc": {
           "label": "SJC (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 137000000,
+          "priceVnd": 136500000,
           "icon": "🥇"
         },
         "vn_pnj": {
@@ -142,19 +142,19 @@
         "vn_btmc": {
           "label": "BTMC (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 137500000,
+          "priceVnd": 136500000,
           "icon": "⭐"
         },
         "vn_doji": {
           "label": "DOJI (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 137000000,
+          "priceVnd": 136500000,
           "icon": "🌟"
         },
         "vn_baotin": {
           "label": "Phú Quý (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 137000000,
+          "priceVnd": 136500000,
           "icon": "✨"
         }
       }
