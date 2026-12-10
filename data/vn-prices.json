@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:00:12.000Z",
+  "updatedAt": "2026-12-10T14:20:03.000Z",
   "source": "Tự động cập nhật từ WebGia/SJC-compatible public pages",
   "description": "Fallback snapshot cho giá vàng và xăng dầu Việt Nam. Runtime APIs thử nguồn live trước, rồi mới dùng file này.",
   "gold": {
@@ -29,8 +29,8 @@
       {
         "brand": "Doji",
         "type": "Vàng SJC",
-        "buy": 132000000,
-        "sell": 136000000,
+        "buy": 132500000,
+        "sell": 136500000,
         "logo": "/logos/gold/DOJI.jpg"
       },
       {
@@ -53,20 +53,20 @@
       {
         "code": "E5 RON92",
         "name": "Xăng E5 RON 92",
-        "region1": 17840,
-        "region2": 18190
+        "region1": 17920,
+        "region2": 18270
       },
       {
         "code": "DO 0.05S",
         "name": "Dầu diesel 0.05S-II",
-        "region1": 24780,
-        "region2": 25270
+        "region1": 23800,
+        "region2": 24270
       },
       {
         "code": "Kerosene",
         "name": "Dầu hỏa",
-        "region1": 24300,
-        "region2": 24780
+        "region1": 23440,
+        "region2": 23900
       },
       {
         "code": "Mazut",
@@ -148,7 +148,7 @@
         "vn_doji": {
           "label": "DOJI (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 136000000,
+          "priceVnd": 136500000,
           "icon": "🌟"
         },
         "vn_baotin": {
@@ -195,7 +195,7 @@
           "label": "Xăng E5 RON92 (VND/L)",
           "unit": "L",
           "fromBarrel": 158.987,
-          "priceVnd": 17840
+          "priceVnd": 17920
         },
         "vn_ron95": {
           "label": "Xăng RON95-III (VND/L)",
@@ -207,7 +207,7 @@
           "label": "Dầu DO 0.05S (VND/L)",
           "unit": "L",
           "fromBarrel": 158.987,
-          "priceVnd": 24780
+          "priceVnd": 23800
         }
       }
     }
