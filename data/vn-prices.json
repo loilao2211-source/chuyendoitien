@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:25:02.000Z",
+  "updatedAt": "2026-12-30T06:05:04.000Z",
   "source": "Tự động cập nhật từ WebGia/SJC-compatible public pages",
   "description": "Fallback snapshot cho giá vàng và xăng dầu Việt Nam. Runtime APIs thử nguồn live trước, rồi mới dùng file này.",
   "gold": {
@@ -8,36 +8,36 @@
       {
         "brand": "SJC",
         "type": "Vàng SJC 1L, 5c, 10c",
-        "buy": 130400000,
-        "sell": 134400000,
+        "buy": 128400000,
+        "sell": 132400000,
         "logo": "/logos/gold/SJC.png"
       },
       {
         "brand": "PNJ",
         "type": "Vàng 9999 (24K)",
-        "buy": 125000000,
-        "sell": 129500000,
+        "buy": 124000000,
+        "sell": 128500000,
         "logo": "/logos/gold/PNJ.webp"
       },
       {
         "brand": "Bảo Tín Minh Châu",
         "type": "Vàng 9999",
-        "buy": 130200000,
-        "sell": 134200000,
+        "buy": 129500000,
+        "sell": 133500000,
         "logo": "/logos/gold/BTMC.png"
       },
       {
         "brand": "Doji",
         "type": "Vàng SJC",
-        "buy": 130400000,
-        "sell": 134400000,
+        "buy": 128400000,
+        "sell": 132400000,
         "logo": "/logos/gold/DOJI.jpg"
       },
       {
         "brand": "Phú Quý",
         "type": "Vàng 999.9",
-        "buy": 130200000,
-        "sell": 134400000,
+        "buy": 128400000,
+        "sell": 132400000,
         "logo": "/logos/gold/PhuQuy.png"
       }
     ],
@@ -130,31 +130,31 @@
         "vn_sjc": {
           "label": "SJC (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 134400000,
+          "priceVnd": 132400000,
           "icon": "🥇"
         },
         "vn_pnj": {
           "label": "PNJ (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 129500000,
+          "priceVnd": 128500000,
           "icon": "💎"
         },
         "vn_btmc": {
           "label": "BTMC (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 134200000,
+          "priceVnd": 133500000,
           "icon": "⭐"
         },
         "vn_doji": {
           "label": "DOJI (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 134400000,
+          "priceVnd": 132400000,
           "icon": "🌟"
         },
         "vn_baotin": {
           "label": "Phú Quý (VND/lượng)",
           "unit": "VND/lượng",
-          "priceVnd": 134400000,
+          "priceVnd": 132400000,
           "icon": "✨"
         }
       }
